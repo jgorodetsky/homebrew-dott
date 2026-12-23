@@ -1,8 +1,8 @@
 class Dott < Formula
   desc "Fuzzy picker for your dotfiles: what is fine, what needs you, and the fixes"
   homepage "https://github.com/jgorodetsky/dott"
-  url "https://github.com/jgorodetsky/dott/archive/refs/tags/v0.3.3.tar.gz"
-  sha256 "61df8aa19614df0549776a7a2dadd3d89b5d845140c6c4ad5b8b0925cb77fe26"
+  url "https://github.com/jgorodetsky/dott/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "46ce853c767554f9d8ec869654a29b0d0d1a24da746ed8cf1afc6cff27cb5018"
   license "MIT"
   head "https://github.com/jgorodetsky/dott.git", branch: "main"
 
